@@ -24,11 +24,11 @@
 }:
 let
   pname = "pen";
-  version = "1.2.10";
+  version = "2.0.1";
 
   src = fetchurl {
     url = "https://github.com/highagency/pen-desktop-releases/releases/download/v${version}/Pen-${version}-linux-x86_64.AppImage";
-    hash = "sha256-EYgN4lmfys1bb8iJVyE3OS3O7HdD1Y2YZxbiukpi/9k=";
+    hash = "sha256-EQiyJwrJGI3asmICWYNrJTGugJua8txdczgpKpz05uU=";
   };
 
   appimageContents = appimageTools.extractType2 { inherit pname version src; };
